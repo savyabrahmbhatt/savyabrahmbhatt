@@ -8,7 +8,7 @@ Five years of building production AI and machine learning systems in Python, wor
 
 ## Projects
 
-### indic-rag-eval *(opening soon)*
+### [indic-rag-eval](https://github.com/savyabrahmbhatt/indic-rag-eval)
 
 Does a RAG assistant still work when people ask in Hindi, Gujarati, or mixed Gujarati-English? On 40 test questions, keyword search over English lessons found the right one first for 88% of English questions and only 10% of Hindi ones. The project is a reference implementation of an evaluation suite: retrieval scores with confidence intervals, code checks and a model grader for answers, a Claude assistant with citations, and an MCP server.
 
