@@ -14,6 +14,18 @@ Does a RAG assistant still work when people ask in Hindi, Gujarati, or mixed Guj
 
 `Python` `Claude API` `MCP` `RAG` `LLM evaluation`
 
+### [payables-agent](https://github.com/savyabrahmbhatt/payables-agent)
+
+An agent that pays supplier invoices and stops to ask a person when something looks off. I made 20% of its tool calls fail: with plain retries, 33 of 200 runs paid an invoice twice. With idempotency keys, all 200 finished and none paid twice.
+
+`LangGraph` `TypeScript` `MCP` `Claude API` `OpenTelemetry`
+
+### [model-drift-monitor](https://github.com/savyabrahmbhatt/model-drift-monitor)
+
+When should a deployed model be retrained? Replaying 41,188 real bank calls in order, the common input-drift alarm (PSI) fired after every batch. Checking predictions against real answers matched its accuracy with 9 retrains instead of 15.
+
+`scikit-learn` `MLflow` `FastAPI` `Monitoring`
+
 ### [Lock In](https://github.com/savyabrahmbhatt/lockin)
 
 A mobile planner you talk to. It interviews you about your goals, then builds a balanced week and changes it by voice. Speech is transcribed on the phone, and editing a task sends the model only that task, not the whole week.
