@@ -8,17 +8,17 @@ Five years of building production AI and machine learning systems in Python, wor
 
 ## Projects
 
-### [indic-rag-eval](https://github.com/savyabrahmbhatt/indic-rag-eval)
-
-Does a RAG assistant still work when people ask in Hindi, Gujarati, or mixed Gujarati-English? On 40 test questions, keyword search over English lessons found the right one first for 88% of English questions and only 10% of Hindi ones. The project is a reference implementation of an evaluation suite: retrieval scores with confidence intervals, code checks and a model grader for answers, a Claude assistant with citations, and an MCP server.
-
-`Python` `Claude API` `MCP` `RAG` `LLM evaluation`
-
 ### [payables-agent](https://github.com/savyabrahmbhatt/payables-agent)
 
 An agent that pays supplier invoices and stops to ask a person when something looks off. I made 20% of its tool calls fail: with plain retries, 33 of 200 runs paid an invoice twice. With idempotency keys, all 200 finished and none paid twice.
 
 `LangGraph` `TypeScript` `MCP` `Claude API` `OpenTelemetry`
+
+### [indic-rag-eval](https://github.com/savyabrahmbhatt/indic-rag-eval)
+
+Does a RAG assistant still work when people ask in Hindi, Gujarati, or mixed Gujarati-English? On 40 test questions, keyword search over English lessons found the right one first for 88% of English questions and only 10% of Hindi ones. The project is a reference implementation of an evaluation suite: retrieval scores with confidence intervals, code checks and a model grader for answers, a Claude assistant with citations, and an MCP server.
+
+`Python` `Claude API` `MCP` `RAG` `LLM evaluation`
 
 ### [model-drift-monitor](https://github.com/savyabrahmbhatt/model-drift-monitor)
 
