@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">Savyasachi Brahmbhatt, Senior AI Engineer</title>
+  <desc id="d">LLM applications, AI agents, RAG and MCP. A diagram shows a request going to an agent, which uses retrieval, SQL and MCP tools, then passes evaluation before it answers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#10243a"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#5b7a99" opacity=".22"/>
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .node { fill: #13283f; stroke: #3b5b7c; stroke-width: 1.5; }
+    .key { fill: #0f3b3d; stroke: #2dd4bf; stroke-width: 2; }
+    .label { fill: #dbe7f3; font-size: 19px; text-anchor: middle; }
+    .edge { fill: none; stroke: #4d7195; stroke-width: 2; }
+    .flow { fill: none; stroke: #2dd4bf; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 26; animation: flow 1.8s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <text x="56" y="126" fill="#f5f9fd" font-size="46" font-weight="700">Savyasachi Brahmbhatt</text>
+  <text x="56" y="176" fill="#2dd4bf" font-size="29" font-weight="600">Senior AI Engineer</text>
+  <text x="56" y="226" fill="#b9cbdd" font-size="23">LLM applications, AI agents, RAG and MCP,</text>
+  <text x="56" y="258" fill="#b9cbdd" font-size="23">from first design to production.</text>
+
+  <g id="edges">
+    <path class="edge" d="M762 100 V140"/><path class="flow" d="M762 100 V140"/>
+    <path class="edge" d="M832 168 C868 168 862 80 900 80"/><path class="flow" d="M832 168 C868 168 862 80 900 80"/>
+    <path class="edge" d="M832 168 H900"/><path class="flow" d="M832 168 H900"/>
+    <path class="edge" d="M832 168 C868 168 862 256 900 256"/><path class="flow" d="M832 168 C868 168 862 256 900 256"/>
+    <path class="edge" d="M762 196 V236"/><path class="flow" d="M762 196 V236"/>
+  </g>
+  <rect class="node" x="692" y="52" width="140" height="48" rx="10"/><text class="label" x="762" y="82">Request</text>
+  <rect class="key" x="692" y="140" width="140" height="56" rx="10"/><text class="label" x="762" y="174" font-weight="700">Agent</text>
+  <rect class="node" x="692" y="236" width="140" height="48" rx="10"/><text class="label" x="762" y="266">Evaluation</text>
+  <rect class="node" x="900" y="54" width="230" height="52" rx="10"/><text class="label" x="1015" y="86">RAG over documents</text>
+  <rect class="node" x="900" y="142" width="230" height="52" rx="10"/><text class="label" x="1015" y="174">Text-to-SQL</text>
+  <rect class="node" x="900" y="230" width="230" height="52" rx="10"/><text class="label" x="1015" y="262">MCP tools</text>
+</svg>

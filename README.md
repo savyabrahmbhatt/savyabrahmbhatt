@@ -1,50 +1,46 @@
-# Savyasachi Brahmbhatt
+<img src="assets/banner.svg" width="100%" alt="Savyasachi Brahmbhatt, Senior AI Engineer. LLM applications, AI agents, RAG and MCP, from first design to production.">
 
-**Senior AI Engineer (LLM applications, AI agents, RAG, LLM evaluation). I take agents from idea to production, and measure whether they work.**
+I design, build and run production AI systems: multi-agent platforms, retrieval-augmented generation (RAG), Text-to-SQL and fine-tuned models. In five years I have shipped them for finance, retail, laboratory and industrial teams, working directly with clients, leading design reviews and mentoring engineers.
 
-Five years of building production AI and machine learning systems in Python, working with client, product and QA teams across finance, retail, laboratory and industrial software. I'm based in Ahmedabad, India, and work in English, Hindi and Gujarati.
+**[LinkedIn](https://www.linkedin.com/in/savyasachi-brahmbhatt)** · **[Email](mailto:savyabrahmbhatt@gmail.com)** · Ahmedabad, India · English, Hindi, Gujarati
 
-[LinkedIn](https://www.linkedin.com/in/savyasachi-brahmbhatt) · [Email](mailto:savyabrahmbhatt@gmail.com)
+## Results in production
 
-## Projects
+| 3–5 days → 20 min | 8,000+ a day | 55% less effort | 99.6% uptime |
+|:--|:--|:--|:--|
+| to build a financial model with an AI assistant | documents processed by a fine-tuned Mistral 7B | for analysts, with Text-to-SQL used by 120+ people a month | on stateless AI services with resilient queues |
 
-### [payables-agent](https://github.com/savyabrahmbhatt/payables-agent)
+## Systems I've built at work
 
-An agent that pays supplier invoices and stops to ask a person when something looks off. I made 20% of its tool calls fail: with plain retries, 33 of 200 runs paid an invoice twice. With idempotency keys, all 200 finished and none paid twice.
+The code is private, so here is what each one does.
 
-`LangGraph` `TypeScript` `MCP` `Claude API` `OpenTelemetry`
+| System | What I built | Stack |
+|:--|:--|:--|
+| **Multi-agent enterprise platform** | Agents that combine hybrid RAG over documents with schema-aware Text-to-SQL. Independent tasks run in parallel, and new data sources plug in without a redesign. | Multi-agent orchestration, RAG, Text-to-SQL |
+| **Financial modelling assistant** | An async engine that turns prompts and scanned files into linked financial models, with isolated sessions for 150+ concurrent users. | Python, asyncio, OCR, LLMs |
+| **Entity extraction service** | A fine-tuned Mistral 7B behind REST endpoints. Precision rose 18% and recall 15%. | Mistral 7B, fine-tuning, REST APIs |
+| **Retail video analytics** | Detection, multi-object tracking and person re-identification on edge devices, so video never leaves the store. | YOLO, tracking, re-identification, edge AI |
+| **Azure MLOps** | Model versioning, drift tracking and automated tests, reaching 99.5% deployment reliability with 40% fewer regressions and false alerts. | Azure ML, MLflow, Docker |
 
-### [indic-rag-eval](https://github.com/savyabrahmbhatt/indic-rag-eval)
+## Open-source projects
 
-Does a RAG assistant still work when people ask in Hindi, Gujarati, or mixed Gujarati-English? On 40 test questions, keyword search over English lessons found the right one first for 88% of English questions and only 10% of Hindi ones. The project is a reference implementation of an evaluation suite: retrieval scores with confidence intervals, code checks and a model grader for answers, a Claude assistant with citations, and an MCP server.
+Personal projects, built with AI coding tools.
 
-`Python` `Claude API` `MCP` `RAG` `LLM evaluation`
+| Project | What it shows | Stack |
+|:--|:--|:--|
+| **[payables-agent](https://github.com/savyabrahmbhatt/payables-agent)** | An AI agent that pays invoices and asks a person when unsure. With 20% of tool calls failing, plain retries paid 33 of 200 invoices twice. Idempotent retries paid none twice. | LangGraph, MCP, TypeScript, OpenTelemetry |
+| **[indic-rag-eval](https://github.com/savyabrahmbhatt/indic-rag-eval)** | RAG evaluation in English, Hindi, Gujarati and mixed Gujarati-English. Keyword search found the right lesson for 88% of English questions but 10% of Hindi ones. A glossary raised Hindi to 90%. | Claude API, embeddings, LLM evals, MCP |
+| **[model-drift-monitor](https://github.com/savyabrahmbhatt/model-drift-monitor)** | When to retrain a deployed model, tested on 41,188 real bank calls. Checking predictions against real answers matched constant retraining with 9 retrains instead of 15. | scikit-learn, MLflow, FastAPI |
+| **[Lock In](https://github.com/savyabrahmbhatt/lockin)** | A voice AI planner for Android and iOS. An LLM coach interviews you, then builds and edits your week by voice. | React Native, Expo, Claude, OpenAI, Gemini |
 
-### [model-drift-monitor](https://github.com/savyabrahmbhatt/model-drift-monitor)
+## Tech stack
 
-When should a deployed model be retrained? Replaying 41,188 real bank calls in order, the common input-drift alarm (PSI) fired after every batch. Checking predictions against real answers matched its accuracy with 9 retrains instead of 15.
-
-`scikit-learn` `MLflow` `FastAPI` `Monitoring`
-
-### [Lock In](https://github.com/savyabrahmbhatt/lockin)
-
-A mobile planner you talk to. It interviews you about your goals, then builds a balanced week and changes it by voice. Speech is transcribed on the phone, and editing a task sends the model only that task, not the whole week.
-
-`React Native` `Expo` `Claude, OpenAI and Gemini APIs`
-
-## Work I've shipped
-
-The code is private, so here is what each system did.
-
-| System | What it did |
-|---|---|
-| **Financial modelling assistant** | Turned prompts and scanned files into linked financial models. Cut build time from 3–5 days to 20 minutes, with 150+ concurrent users. |
-| **Text-to-SQL assistant** | Let 120+ non-technical users a month query PostgreSQL in plain language, with 55% less query effort for analysts. |
-| **Entity extraction** | Fine-tuned Mistral 7B, raising precision by 18% and recall by 15%. Processes 8,000+ documents a day. |
-| **Enterprise knowledge platform** | Multi-agent system combining hybrid RAG over documents with Text-to-SQL over databases. Independent tasks run in parallel, and new data sources can be added without a redesign. |
-
-## What I work with
-
-**LLM systems:** agent orchestration, tool calling, hybrid retrieval, fine-tuning, LangGraph, LangChain, LlamaIndex, vLLM, Hugging Face<br>
-**Backend and data:** Python, FastAPI, asyncio, PostgreSQL, pgvector, Pinecone, ChromaDB<br>
-**Running it:** Docker, Kubernetes, GitHub Actions, MLflow, OpenTelemetry, AWS, Azure
+| Area | Tools |
+|:--|:--|
+| **Generative AI and LLMs** | Claude, OpenAI, Gemini, Llama, Mistral, DeepSeek, prompt engineering, fine-tuning, vLLM, Hugging Face |
+| **AI agents** | LangGraph, LangChain, LlamaIndex, CrewAI, Model Context Protocol (MCP), tool calling, multi-agent orchestration, human-in-the-loop |
+| **RAG and search** | Hybrid retrieval, re-ranking, embeddings, pgvector, Pinecone, ChromaDB, Weaviate |
+| **Evaluation and observability** | LLM evals, guardrails, OpenTelemetry, drift monitoring |
+| **Machine learning and vision** | PyTorch, TensorFlow, scikit-learn, YOLO, SAM, OpenCV, OCR |
+| **Backend** | Python, SQL, FastAPI, Flask, asyncio, PostgreSQL, microservices |
+| **Cloud and MLOps** | AWS (Bedrock, IoT Core), Azure ML, GCP Vertex AI, Docker, Kubernetes, GitHub Actions, MLflow, Airflow |
